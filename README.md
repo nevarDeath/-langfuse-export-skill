@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="langfuse-export — a Claude Code skill: local Langfuse → Langfuse Cloud, audited & redacted" width="100%">
+</p>
+
 # langfuse-export — a Claude Code skill
 
 Export your Claude Code sessions from a **self-hosted / local Langfuse** into
@@ -36,14 +40,14 @@ Any one of:
 
 ```bash
 # skills CLI
-npx skills add <owner>/<repo> --skill "langfuse-export"
+npx skills add nevarDeath/-langfuse-export-skill --skill "langfuse-export"
 
 # or manually (user-level)
-git clone https://github.com/<owner>/<repo>
-cp -r <repo>/langfuse-export ~/.claude/skills/
+git clone https://github.com/nevarDeath/-langfuse-export-skill
+cp -r ./-langfuse-export-skill/langfuse-export ~/.claude/skills/
 
 # or per-project
-cp -r <repo>/langfuse-export <your-project>/.claude/skills/
+cp -r ./-langfuse-export-skill/langfuse-export <your-project>/.claude/skills/
 ```
 
 Then in a new Claude Code session: `/langfuse-export` (or just ask Claude to
