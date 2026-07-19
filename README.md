@@ -40,14 +40,14 @@ Any one of:
 
 ```bash
 # skills CLI
-npx skills add nevarDeath/-langfuse-export-skill --skill "langfuse-export"
+npx skills add nevarDeath/langfuse-export-skill --skill "langfuse-export"
 
 # or manually (user-level)
-git clone https://github.com/nevarDeath/-langfuse-export-skill
-cp -r ./-langfuse-export-skill/langfuse-export ~/.claude/skills/
+git clone https://github.com/nevarDeath/langfuse-export-skill
+cp -r langfuse-export-skill/langfuse-export ~/.claude/skills/
 
 # or per-project
-cp -r ./-langfuse-export-skill/langfuse-export <your-project>/.claude/skills/
+cp -r langfuse-export-skill/langfuse-export <your-project>/.claude/skills/
 ```
 
 Then in a new Claude Code session: `/langfuse-export` (or just ask Claude to
